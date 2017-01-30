@@ -1,1 +1,1 @@
-See the topics on the right.
+Hello Java developer. Please read and follow the guidelines on the right.

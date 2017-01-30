@@ -19,8 +19,8 @@ When logging values, always decorate placeholders to distinguish them from norma
 // Noncompliant - placeholder not decorated
 logger.warn("Attribute {0} has not been set", attribute);
 ```
-Produces `Invalid attribute name` for attribute `attribute = "name"`.
-Produces `Invalid attribute ` for attribute `attribute = ""`.
+Produces `Invalid attribute name` for `attribute = "name"`.
+Produces `Invalid attribute ` for `attribute = ""`.
 
 ### Compliant Solution
 ```

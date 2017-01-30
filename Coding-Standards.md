@@ -12,20 +12,20 @@ We try to detect and report as many violations with [Codacy](https://www.codacy.
 
 ## Always decorate placeholders
 
-When logging values, always decorate placeholders.
+When logging values, always decorate placeholders to distinguish them from normal words.
 
 ### Noncompliant Code Example
 ```
 // Noncompliant - placeholder not decorated
 logger.warn("Attribute {0} has not been set", attribute);
 ```
+Produces `Invalid attribute name` for attribute `attribute = "name"`.
+Produces `Invalid attribute ` for attribute `attribute = ""`.
 
 ### Compliant Solution
 ```
 logger.warn("Attribute '{0}' has not been set", attribute);
 logger.warn("Attribute has not been set: {0}", attribute);
 ```
-
-### Reason
-An error message like `Invalid attribute name` is misleading.
-An error message like `Invalid attribute 'name'` or `Invalid attribute: name` avoids confusion.
+Produces `Invalid attribute 'name'` or `Invalid attribute: name` for attribute `attribute = "name"`.
+Produces `Invalid attribute ''` or `Invalid attribute: ` for attribute `attribute = ""`.

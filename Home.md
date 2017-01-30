@@ -1,1 +1,1 @@
-Welcome to the java-guidelines wiki!
+See the topics on the right.

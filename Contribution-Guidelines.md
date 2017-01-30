@@ -42,9 +42,9 @@ To be considered as "done", a feature must:
 
 | Log level     | When to use   | When **not** to use | Example |
 | ------------- | ------------- | ------------------- | ----------------- |
-| `TRACE`   | Information that is **low level** and only of interest during development. | Any other purpose | Network traffic, `Received 512 bytes from FA`, `Creating directory xxx` |
-| `DEBUG`    | Information that is **important to understand problems**. Use for repeating things. | Any other purpose | `Received game info from server: GameInfo{uid=3876249, title='All welcome!!!', state=OPEN}` |
-| `INFO`    | Events that are **interesting** ("milestones"). | For repeating things | `Connected to server at lobby.faforever.com:8167` |
+| `TRACE`   | Information that is **low-level** and only of interest during development. | Any other purpose | Network traffic, `Received 512 bytes from FA`, `Creating directory xxx` |
+| `DEBUG`    | Information that is **interesting for developers**. Use for repeating things. | Any other purpose | `Received game info from server: GameInfo{uid=3876249, title='All welcome!!!', state=OPEN}` |
+| `INFO`    | Events that are **interesting for system administrators**. | For repeating or low-level things | `Connected to server at lobby.faforever.com:8167` |
 | `WARN`    | Events that **need attention but don't lead to malfunction** | Any other purpose | `Could not connect to lobby.faforever.com:8167` |
 | `ERROR`   | If, and only if, something is **unexpected, unrecoverable or leads to data loss or malfunction** | Things that are recoverable | `Cannot read client.prefs` |
 

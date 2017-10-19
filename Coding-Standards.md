@@ -19,13 +19,13 @@ When logging values, always decorate placeholders to distinguish them from norma
 // Noncompliant - placeholder not decorated
 logger.warn("Attribute {0} has not been set", attribute);
 ```
-* Produces `Attribute name has not been set` for `attribute = "name"`.
-* Produces `Attribute  has not been set` for `attribute = ""`.
+* Produces `Attribute name has not been set` for `attribute = "name"`, in which case we don't know if "name" is part of the sentence or an identifier.
+* Produces `Attribute  has not been set` for `attribute = ""`, in which case we don't see that there's an empty value being logged.
 
 ### Compliant Solution
 ```
 logger.warn("Attribute '{0}' has not been set", attribute);
 logger.warn("Attribute has not been set: {0}", attribute);
 ```
-* Produces `Attribute 'name' has not been set` or `Attribute has not been set: name` for attribute `attribute = "name"`.
-* Produces `Attribute '' has not been set` or `Attribute has not been set: ''` for attribute `attribute = ""`.
+* Produces `Attribute 'name' has not been set` or `Attribute has not been set: name` for attribute `attribute = "name"`, which makes it clear that "name" is not part of the sentence but an identifier.
+* Produces `Attribute '' has not been set` or `Attribute has not been set: ` for attribute `attribute = ""`, which makes it clear that there is an empty value.

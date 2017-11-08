@@ -17,7 +17,7 @@ When logging values, always decorate placeholders to distinguish them from norma
 ### Noncompliant Code Example
 ```
 // Noncompliant - placeholder not decorated
-logger.warn("Attribute {0} has not been set", attribute);
+logger.warn("Attribute {} has not been set", attribute);
 ```
 * Produces `Attribute name has not been set` for `attribute = "name"`, in which case we don't know if "name" is part of the sentence or an identifier.
 * Produces `Attribute  has not been set` for `attribute = ""`, in which case we don't see that there's an empty value being logged.

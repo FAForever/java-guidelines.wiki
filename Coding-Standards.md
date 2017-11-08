@@ -24,8 +24,8 @@ logger.warn("Attribute {0} has not been set", attribute);
 
 ### Compliant Solution
 ```
-logger.warn("Attribute '{0}' has not been set", attribute);
-logger.warn("Attribute has not been set: {0}", attribute);
+logger.warn("Attribute '{}' has not been set", attribute);
+logger.warn("Attribute has not been set: {}", attribute);
 ```
 * Produces `Attribute 'name' has not been set` or `Attribute has not been set: name` for attribute `attribute = "name"`, which makes it clear that "name" is not part of the sentence but an identifier.
 * Produces `Attribute '' has not been set` or `Attribute has not been set: ` for attribute `attribute = ""`, which makes it clear that there is an empty value.
